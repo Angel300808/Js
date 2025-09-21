@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+body {
+  background: #fbfaf9; /* Un blanco roto, muy suave */
+  color: #4a4a4a; /* Un gris oscuro, casi negro */
+  padding: 10px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #2c3e50; /* Un gris azulado oscuro, muy profesional */
+}
+
+p {
+  margin-bottom: 20px;
+  color: #7f8c8d; /* Un gris más claro para los párrafos */
+}
+
+a {
+  display: block;
+  max-width: 400px;
+  margin: 10px auto;
+  padding: 14px;
+  background: #1abc9c; /* Un verde azulado (turquesa) para los botones */
+  color: #fff;
+  border-radius: 6px;
+  font-size: 15px;
+  text-decoration: none;
+  transition: background 0.2s ease-in-out, transform 0.2s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+a:hover {
+  background: #16a085; /* Un tono más oscuro del verde azulado al pasar el ratón */
+  transform: translateY(-3px);
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}

@@ -1,0 +1,56 @@
+body {
+    font-family: "Roboto", sans-serif;
+    margin: 40px;
+    background-color: #fbfaf9;
+    color: #4a4a4a;
+    text-align: center;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+p {
+    font-size: 15px;
+    color: #7f8c8d;
+    margin-bottom: 10px;
+}
+
+input[type="number"],
+input[type="date"],
+input[type="text"] {
+    width: 400px;
+    padding: 10px;
+    border: none;
+    background-color: #f0f2f5;
+    color: #4a4a4a;
+    font-size: 14px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+button,
+input[type="submit"] {
+    padding: 10px 20px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    background-color: #1abc9c;
+    color: #fff;
+    border-radius: 6px;
+    transition: background-color 0.2s ease-in-out;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: #16a085;
+}
+
+#resultado,
+#numeros {
+    font-size: 16px;
+    color: #2c3e50;
+}
